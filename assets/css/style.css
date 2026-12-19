@@ -410,3 +410,5 @@ kbd { font: 500 .72rem var(--font-mono); background: #23395c; border-radius: 5px
   .hero__stats div + div { padding-left: 18px; }
   .hero__stats b { font-size: 1.6rem; }
 }
+
+.contact__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
