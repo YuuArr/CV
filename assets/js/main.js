@@ -83,3 +83,20 @@ document.querySelectorAll('[data-copy]').forEach((btn) => {
     }
   });
 });
+
+// Certificate lightbox
+const box = document.querySelector('.lightbox');
+const boxImg = box.querySelector('img');
+const boxTitle = box.querySelector('.lightbox__title');
+let lastThumb = null;
+document.querySelectorAll('.cert__thumb').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    lastThumb = btn;
+    boxImg.src = btn.dataset.full;
+    boxImg.alt = 'Sertifikat ' + btn.dataset.title;
+    boxTitle.textContent = btn.dataset.title;
+    box.showModal();
+  });
+});
+box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+box.addEventListener('close', () => { if (lastThumb) lastThumb.focus(); });

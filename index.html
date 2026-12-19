@@ -413,13 +413,45 @@
 
         <div class="panel panel--wide reveal">
           <h3 class="panel__title mono">Sertifikat &amp; pelatihan</h3>
-          <ul class="certs">
-            <li><span class="certs__date mono">Nov 2026</span><strong>Ethical Hacker</strong><span>Cisco Networking Academy</span></li>
-            <li><span class="certs__date mono">Nov 2026</span><strong>Data Analytics Essentials</strong><span>Cisco Networking Academy</span></li>
-            <li><span class="certs__date mono">Sep 2026</span><strong>Gemini Certified University Student</strong><span>Google for Education · berlaku hingga Sep 2029</span></li>
-            <li><span class="certs__date mono">Feb 2026</span><strong>CCNA: Switching, Routing, and Wireless Essentials</strong><span>Cisco Networking Academy, UNIKOM</span></li>
+          <ul class="cert-grid">
+            <li class="cert">
+              <button class="cert__thumb" type="button" data-full="assets/img/sertifikat/ethical.webp" data-title="Ethical Hacker" aria-label="Perbesar sertifikat Ethical Hacker">
+                <img src="assets/img/sertifikat/ethical-kecil.webp" width="520" height="352" loading="lazy" alt="Sertifikat Ethical Hacker">
+                <span class="cert__zoom mono">Perbesar</span>
+              </button>
+              <div class="cert__info"><span class="certs__date mono">Nov 2026</span><strong>Ethical Hacker</strong><span>Cisco Networking Academy</span></div>
+            </li>
+            <li class="cert">
+              <button class="cert__thumb" type="button" data-full="assets/img/sertifikat/data.webp" data-title="Data Analytics Essentials" aria-label="Perbesar sertifikat Data Analytics Essentials">
+                <img src="assets/img/sertifikat/data-kecil.webp" width="520" height="352" loading="lazy" alt="Sertifikat Data Analytics Essentials">
+                <span class="cert__zoom mono">Perbesar</span>
+              </button>
+              <div class="cert__info"><span class="certs__date mono">Nov 2026</span><strong>Data Analytics Essentials</strong><span>Cisco Networking Academy</span></div>
+            </li>
+            <li class="cert">
+              <button class="cert__thumb" type="button" data-full="assets/img/sertifikat/gemini.webp" data-title="Gemini Certified University Student" aria-label="Perbesar sertifikat Gemini Certified University Student">
+                <img src="assets/img/sertifikat/gemini-kecil.webp" width="518" height="400" loading="lazy" alt="Sertifikat Gemini Certified University Student">
+                <span class="cert__zoom mono">Perbesar</span>
+              </button>
+              <div class="cert__info"><span class="certs__date mono">Sep 2026</span><strong>Gemini Certified University Student</strong><span>Google for Education · berlaku hingga Sep 2029</span></div>
+            </li>
+            <li class="cert">
+              <button class="cert__thumb" type="button" data-full="assets/img/sertifikat/srwe.webp" data-title="CCNA: Switching, Routing, and Wireless Essentials" aria-label="Perbesar sertifikat CCNA: Switching, Routing, and Wireless Essentials">
+                <img src="assets/img/sertifikat/srwe-kecil.webp" width="520" height="352" loading="lazy" alt="Sertifikat CCNA: Switching, Routing, and Wireless Essentials">
+                <span class="cert__zoom mono">Perbesar</span>
+              </button>
+              <div class="cert__info"><span class="certs__date mono">Feb 2026</span><strong>CCNA: Switching, Routing, and Wireless Essentials</strong><span>Cisco Networking Academy, UNIKOM</span></div>
+            </li>
+            <li class="cert">
+              <button class="cert__thumb" type="button" data-full="assets/img/sertifikat/itn.webp" data-title="CCNA: Introduction to Networks" aria-label="Perbesar sertifikat CCNA: Introduction to Networks">
+                <img src="assets/img/sertifikat/itn-kecil.webp" width="520" height="352" loading="lazy" alt="Sertifikat CCNA: Introduction to Networks">
+                <span class="cert__zoom mono">Perbesar</span>
+              </button>
+              <div class="cert__info"><span class="certs__date mono">Feb 2025</span><strong>CCNA: Introduction to Networks</strong><span>Cisco Networking Academy, UNIKOM</span></div>
+            </li>
+          </ul>
+          <ul class="certs certs--extra">
             <li><span class="certs__date mono">Jan 2026</span><strong>Pelatihan Manajemen Referensi dengan Mendeley</strong><span>Perpustakaan UNIKOM</span></li>
-            <li><span class="certs__date mono">Feb 2025</span><strong>CCNA: Introduction to Networks</strong><span>Cisco Networking Academy, UNIKOM</span></li>
           </ul>
         </div>
       </div>
@@ -453,6 +485,11 @@
     </div>
   </footer>
 
+  <dialog class="lightbox" aria-label="Pratinjau sertifikat">
+    <form method="dialog"><button class="lightbox__close" aria-label="Tutup">×</button></form>
+    <img src="" alt="">
+    <p class="lightbox__title"></p>
+  </dialog>
   <div class="toast" role="status" aria-live="polite"></div>
   <script src="assets/js/main.js" defer></script>
 </body>

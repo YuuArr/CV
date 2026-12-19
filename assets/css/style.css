@@ -352,3 +352,41 @@ kbd { font: 500 .72rem var(--font-mono); background: #23395c; border-radius: 5px
   border: 1.5px solid #3b4f70; background: #142238; color: #c9d2e0;
 }
 .ml span.is-best { border-color: var(--signal); color: #fff; box-shadow: 0 0 18px -4px var(--signal); }
+
+/* Certificate gallery */
+.cert-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; margin-bottom: 8px; }
+.cert { display: flex; flex-direction: column; gap: 10px; }
+.cert__thumb {
+  position: relative; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  background: #fff; cursor: zoom-in; aspect-ratio: 4 / 3; display: grid; place-items: center;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.cert__thumb img { width: 100%; height: 100%; object-fit: contain; padding: 6px; }
+.cert__thumb:hover { border-color: var(--ink); box-shadow: var(--shadow); transform: translateY(-2px); }
+.cert__zoom {
+  position: absolute; right: 8px; bottom: 8px; background: var(--ink); color: var(--paper);
+  padding: 3px 8px; border-radius: 6px; font-size: .7rem; opacity: 0; transition: opacity .2s;
+}
+.cert__thumb:hover .cert__zoom, .cert__thumb:focus-visible .cert__zoom { opacity: 1; }
+.cert__info { display: flex; flex-direction: column; gap: 2px; }
+.cert__info strong { font-size: .92rem; font-weight: 600; line-height: 1.35; }
+.cert__info span:last-child { font-size: .8rem; color: var(--muted); }
+.cert__info .certs__date { color: var(--accent); }
+.certs--extra { margin-top: 12px; grid-template-columns: 1fr; }
+.certs--extra li { border-bottom: 0; border-top: 1px solid var(--line); }
+
+/* Lightbox */
+.lightbox {
+  border: 0; padding: 0; background: transparent; max-width: min(1000px, 94vw); max-height: 92vh; overflow: visible;
+}
+.lightbox::backdrop { background: rgba(10, 16, 26, .82); }
+.lightbox img { width: 100%; height: auto; max-height: 82vh; object-fit: contain; border-radius: 10px; background: #fff; }
+.lightbox__title { color: #e6ebf2; text-align: center; margin: 12px 0 0; font-size: .95rem; }
+.lightbox__close {
+  position: absolute; top: -14px; right: -14px; width: 38px; height: 38px; border-radius: 50%;
+  border: 0; background: var(--paper); color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer;
+}
+@media (max-width: 760px) {
+  .cert-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .lightbox__close { top: -46px; right: 0; }
+}
