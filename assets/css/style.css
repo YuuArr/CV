@@ -281,7 +281,7 @@ kbd { font: 500 .72rem var(--font-mono); background: #23395c; border-radius: 5px
 .contact .index { color: var(--signal); }
 .contact__inner { text-align: center; max-width: 900px; }
 .contact .lead { color: #b9c3d3; margin: 16px auto 32px; }
-.contact__links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 24px; }
+.contact__links { display: grid; grid-template-columns: repeat(2, 1fr); max-width: 760px; margin-inline: auto; gap: 14px; margin-bottom: 24px; }
 .contact__item {
   display: flex; flex-direction: column; gap: 4px; text-decoration: none; text-align: left;
   padding: 20px 22px; border: 1px solid #2e3e57; border-radius: var(--radius); transition: border-color .2s, background .2s;
