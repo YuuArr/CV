@@ -188,15 +188,20 @@ ul { margin: 0; padding: 0; }
 }
 .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: #c8c3b6; }
 .card[hidden] { display: none; }
-.card__media { margin: 0; aspect-ratio: 16 / 9; background: var(--ink); overflow: hidden; }
+.card__media { margin: 0; aspect-ratio: 4 / 3; background: var(--ink); overflow: hidden; }
 .card__media img { width: 100%; height: 100%; object-fit: cover; }
 .card__media--light { background: #fff; }
-.card__media--light img { object-fit: contain; padding: 6px; }
-.card__media--phone { background: linear-gradient(160deg, #1b2c46, #0f1a2a); display: grid; place-items: center; }
-.card__media--phone img {
-  width: auto; height: 118%; margin-top: 22%; border-radius: 14px;
-  box-shadow: 0 18px 40px -10px rgba(0, 0, 0, .6); object-fit: contain;
+.card__media--light img { object-fit: contain; padding: 10px; }
+.card__media--phones {
+  display: flex; justify-content: center; align-items: center; gap: 14px; padding: 14px;
+  background: linear-gradient(160deg, #1b2c46, #0f1a2a);
 }
+.card__media--phones img {
+  width: auto; height: 100%; object-fit: contain; border-radius: 12px;
+  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, .65);
+}
+.card__media--fit { background: #0f1a2a; display: grid; place-items: center; padding: 12px; }
+.card__media--fit img { width: 100%; height: 100%; object-fit: contain; border-radius: 6px; }
 .card__body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
 .card__meta { display: flex; justify-content: space-between; color: var(--muted); margin-bottom: 10px; }
 .card h3 { font-size: 1.22rem; font-weight: 600; margin-bottom: 10px; }
