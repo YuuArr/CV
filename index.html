@@ -8,70 +8,46 @@
   <meta property="og:title" content="Yudis Jalu Wicaksono — IoT, Embedded &amp; Software">
   <meta property="og:description" content="Proyek IoT, embedded systems, jaringan, dan aplikasi berbasis AI.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f5f3ee">
+  <meta name="theme-color" content="#0b1424">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23132033'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='700' font-size='14' fill='%23f5f3ee' text-anchor='middle'%3EYJ%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/gelap.css">
 </head>
 <body>
   <a class="skip" href="#konten">Lewati ke konten</a>
 
-  <header class="nav" id="atas">
-    <div class="wrap nav__inner">
-      <a class="brand" href="#atas" aria-label="Kembali ke atas">
-        <span class="brand__mark">YJ</span>
-        <span class="brand__name">Yudis Jalu Wicaksono</span>
-      </a>
-      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Buka menu">
-        <span></span><span></span>
-      </button>
-      <nav id="menu" class="nav__menu" aria-label="Navigasi utama">
-        <a href="#tentang">Tentang</a>
-        <a href="#pengalaman">Pengalaman</a>
-        <a href="#proyek">Proyek</a>
-        <a href="#keahlian">Keahlian</a>
-        <a href="#akademik">Akademik</a>
-        <a class="nav__cta" href="#kontak">Kontak</a>
-      </nav>
-    </div>
+  <header class="nav rail" id="atas-nav">
+    <button class="nav__toggle" hidden aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span></span><span></span></button>
+    <nav id="menu" class="nav__menu" aria-label="Navigasi utama"><a href="#atas" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></a><a href="#tentang" aria-label="Tentang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Tentang</span></a><a href="#pengalaman" aria-label="Pengalaman"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>Pengalaman</span></a><a href="#proyek" aria-label="Proyek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Proyek</span></a><a href="#keahlian" aria-label="Keahlian"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span>Keahlian</span></a><a href="#akademik" aria-label="Akademik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg><span>Akademik</span></a><a href="#kontak" aria-label="Kontak"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Kontak</span></a></nav>
   </header>
 
   <main id="konten">
     <!-- HERO -->
-    <section class="hero">
-      <div class="wrap hero__grid">
-        <div class="hero__text">
-          <p class="eyebrow"><span class="dot"></span>Terbuka untuk posisi junior · Bandung Raya &amp; Jabodetabek</p>
-          <h1>Merancang perangkat IoT dan aplikasi yang teruji, dari sensor sampai layar.</h1>
-          <p class="lead">Saya <strong>Yudis Jalu Wicaksono</strong>, lulusan S1 Sistem Komputer Universitas Komputer Indonesia (UNIKOM). Saya membangun perangkat berbasis Raspberry Pi, Arduino, dan ESP32 hingga uji lapangan, serta aplikasi Android dan web yang memakai machine learning.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#proyek">Lihat proyek</a>
-            <a class="btn btn--ghost" href="assets/cv/CV_Yudis_Jalu_Wicaksono.pdf" download>Unduh CV ↓</a>
-            <a class="btn btn--ghost" href="https://github.com/YuuArr" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="btn btn--ghost" href="https://www.linkedin.com/in/yudis-jalu-2ba461457/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          </div>
-          <div class="hero__stats">
-            <div><b>3,68</b><span>IPK / 4,00</span></div>
-            <div><b>9</b><span>Proyek</span></div>
-            <div><b>2</b><span>Publikasi ilmiah</span></div>
-          </div>
+    <section class="hero" id="atas">
+      <div class="wrap hero__c">
+        <figure class="avatar"><img src="assets/img/foto-yudis.webp" width="640" height="800" alt="Foto Yudis Jalu Wicaksono saat wisuda di UNIKOM"></figure>
+        <p class="avail"><span class="dot"></span>Terbuka untuk posisi junior · Bandung Raya &amp; Jabodetabek</p>
+        <h1 class="name">Halo, saya <span>Yudis Jalu Wicaksono</span></h1>
+        <p class="role">Saya seorang <span class="type" data-roles="Junior IoT / Embedded Engineer|Network Engineer|Software Developer">Junior IoT / Embedded Engineer</span></p>
+        <p class="tagline">Merancang perangkat IoT dan aplikasi yang teruji, dari sensor sampai layar.</p>
+        <p class="lead">Saya <strong>Yudis Jalu Wicaksono</strong>, lulusan S1 Sistem Komputer Universitas Komputer Indonesia (UNIKOM). Saya membangun perangkat berbasis Raspberry Pi, Arduino, dan ESP32 hingga uji lapangan, serta aplikasi Android dan web yang memakai machine learning.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#proyek">Lihat proyek</a>
+          <a class="btn btn--ghost" href="assets/cv/CV_Yudis_Jalu_Wicaksono.pdf" download>Unduh CV</a>
+          <a class="btn btn--ghost" href="https://github.com/YuuArr" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/yudis-jalu-2ba461457/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-
-        <aside class="spec" aria-label="Ringkasan singkat">
-          <figure class="spec__photo"><img src="assets/img/foto-yudis.webp" width="640" height="800" alt="Foto Yudis Jalu Wicaksono saat wisuda di UNIKOM"></figure>
-          <div class="spec__head">
-            <span class="mono">PROFIL / 2026</span>
-            <span class="spec__led" aria-hidden="true"></span>
-          </div>
-          <dl class="spec__list">
-            <div><dt>Pendidikan</dt><dd>S.Kom., Sistem Komputer UNIKOM</dd></div>
-            <div><dt>Fokus</dt><dd>IoT · Embedded · Jaringan · Aplikasi AI</dd></div>
-            <div><dt>Peran dicari</dt><dd>Junior IoT / Embedded Engineer, Network Engineer, Software Developer</dd></div>
-            <div><dt>Lokasi</dt><dd>Bandung dan sekitarnya, Jabodetabek</dd></div>
-          </dl>
-        </aside>
+        <dl class="hero__facts">
+          <div><dt>IPK</dt><dd>3,68 / 4,00</dd></div>
+          <div><dt>Proyek</dt><dd>9 proyek</dd></div>
+          <div><dt>Publikasi ilmiah</dt><dd>2 jurnal</dd></div>
+          <div><dt>Pendidikan</dt><dd>S.Kom., Sistem Komputer UNIKOM</dd></div>
+          <div><dt>Fokus</dt><dd>IoT · Embedded · Jaringan · Aplikasi AI</dd></div>
+          <div><dt>Lokasi</dt><dd>Bandung dan sekitarnya, Jabodetabek</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -79,7 +55,7 @@
     <section class="section" id="tentang">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="index mono">01</p>
+          <p class="index mono" hidden>01</p>
           <h2>Tentang saya</h2>
         </header>
         <div class="about reveal">
@@ -102,7 +78,7 @@
     <section class="section section--alt" id="pengalaman">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="index mono">02</p>
+          <p class="index mono" hidden>02</p>
           <h2>Pengalaman</h2>
         </header>
         <ol class="timeline">
@@ -167,7 +143,7 @@
       <div class="wrap">
         <header class="section__head section__head--row reveal">
           <div>
-            <p class="index mono">03</p>
+            <p class="index mono" hidden>03</p>
             <h2>Proyek pilihan</h2>
             <p class="section__sub">Klik “Detail” pada kartu untuk melihat cara kerja dan hasil pengujiannya.</p>
           </div>
@@ -197,7 +173,7 @@
                   <li>Uji kelayakan di SDN Kencana Indah 02: 92,14% (7 guru) dan 90,54% (28 siswa), kategori “Sangat Baik”.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/Globe-Sentuh" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/Globe-Sentuh" target="_blank" rel="noopener">GitHub</a></div>
             </div>
           </article>
 
@@ -223,7 +199,7 @@
                   <li>Dipublikasikan di NED University Journal of Research (INCITEST'25), sebagai penulis pertama.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/SiPilah" target="_blank" rel="noopener">GitHub ↗</a><a href="https://doi.org/10.35453/NEDJR-INCITEST015-2025" target="_blank" rel="noopener">Jurnal ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/SiPilah" target="_blank" rel="noopener">GitHub</a><a href="https://doi.org/10.35453/NEDJR-INCITEST015-2025" target="_blank" rel="noopener">Jurnal</a></div>
             </div>
           </article>
 
@@ -249,7 +225,7 @@
                   <li>Diuji dengan Vitest dan Playwright.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/PinoutLab" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/PinoutLab" target="_blank" rel="noopener">GitHub</a></div>
             </div>
           </article>
 
@@ -270,7 +246,7 @@
                   <li>114 tes Flutter dan 42 tes backend di CI; dirilis sebagai APK Android dan versi web.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/angl" target="_blank" rel="noopener">GitHub ↗</a><a href="https://yuuarr.github.io/angl/" target="_blank" rel="noopener">Coba versi web ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/angl" target="_blank" rel="noopener">GitHub</a><a href="https://yuuarr.github.io/angl/" target="_blank" rel="noopener">Coba versi web</a></div>
             </div>
           </article>
 
@@ -290,7 +266,7 @@
                   <li>Panggilan Gemini lewat Cloudflare Worker dengan validasi dan pembatas laju; 164 tes otomatis lulus.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/Rutinku" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/Rutinku" target="_blank" rel="noopener">GitHub</a></div>
             </div>
           </article>
 
@@ -310,7 +286,7 @@
                   <li>Anggaran, simulasi cicilan, ekspor CSV, dan APK v1.1.1 yang dirilis lewat CI.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/Flowcast" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/Flowcast" target="_blank" rel="noopener">GitHub</a></div>
             </div>
           </article>
 
@@ -330,7 +306,7 @@
                   <li>Diuji dengan tes unit (Vitest) dan tes render untuk setiap efek (Playwright).</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/ARRthistic" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/ARRthistic" target="_blank" rel="noopener">GitHub</a></div>
             </div>
           </article>
 
@@ -354,7 +330,7 @@
                   <li>133 tes berjalan di CI memakai model tiruan Premiere di Node.js.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/Efek-Premiere-Pro" target="_blank" rel="noopener">GitHub ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/Efek-Premiere-Pro" target="_blank" rel="noopener">GitHub</a></div>
             </div>
           </article>
 
@@ -379,7 +355,7 @@
                   <li>Repo GitHub-nya mengulang studi ini dalam Python, dengan data uji yang terpisah dari data latih.</li>
                 </ul>
               </details>
-              <div class="card__links"><a href="https://github.com/YuuArr/Deteksi-Penyakit-Liver" target="_blank" rel="noopener">GitHub ↗</a><a href="https://doi.org/10.34010/komputika.v15i1.19799" target="_blank" rel="noopener">Jurnal ↗</a></div>
+              <div class="card__links"><a href="https://github.com/YuuArr/Deteksi-Penyakit-Liver" target="_blank" rel="noopener">GitHub</a><a href="https://doi.org/10.34010/komputika.v15i1.19799" target="_blank" rel="noopener">Jurnal</a></div>
             </div>
           </article>
         </div>
@@ -390,10 +366,10 @@
     <section class="section section--alt" id="keahlian">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="index mono">04</p>
+          <p class="index mono" hidden>04</p>
           <h2>Keahlian teknis</h2>
         </header>
-        <div class="skills">
+        <div class="skills-wrap"><ul class="orbit" aria-label="Teknologi utama"><li title="Raspberry Pi"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m19.8955 10.8961-.1726-.3028c.0068-2.1746-1.0022-3.061-2.1788-3.7348.356-.0938.7237-.1711.8245-.6182.6118-.1566.7397-.4398.8011-.7398.16-.1066.6955-.4061.6394-.9211.2998-.2069.4669-.4725.3819-.8487.3222-.3515.407-.6419.2702-.9096.3868-.4805.2152-.7295.05-.9817.2897-.5254.0341-1.0887-.7758-.9944-.3221-.4733-1.0244-.3659-1.133-.3637-.1215-.1519-.2819-.2821-.7755-.219-.3197-.2851-.6771-.2364-1.0458-.0964-.4378-.3403-.7275-.0675-1.0584.0356-.53-.1706-.6513.0631-.9117.1583-.5781-.1203-.7538.1416-1.0309.4182l-.3224-.0063c-.8719.5061-1.305 1.5366-1.4585 2.0664-.1536-.5299-.5858-1.5604-1.4575-2.0664l-.3223.0063C9.942.5014 9.7663.2394 9.1883.3597 8.9279.2646 8.807.0309 8.2766.2015c-.2172-.0677-.417-.2084-.6522-.2012l.0004.0002C7.5017.0041 7.369.049 7.2185.166c-.3688-.1401-.7262-.1887-1.0459.0964-.4936-.0631-.654.0671-.7756.219C5.2887.4791 4.5862.3717 4.264.845c-.8096-.0943-1.0655.4691-.7756.9944-.1653.2521-.3366.5013.05.9819-.1367.2677-.0519.5581.2703.9096-.085.3763.0822.6418.3819.8487-.0561.515.4795.8144.6394.9211.0614.3001.1894.5832.8011.7398.1008.4472.4685.5244.8245.6183-1.1766.6737-2.1856 1.56-2.1788 3.7348l-.1724.3028c-1.3491.8082-2.5629 3.4056-.6648 5.5167.124.6609.3319 1.1355.5171 1.6609.2769 2.117 2.0841 3.1082 2.5608 3.2255.6984.524 1.4423 1.0212 2.449 1.3696.949.964 1.977 1.3314 3.0107 1.3308.0152 0 .0306.0002.0457 0 1.0337.0006 2.0618-.3668 3.0107-1.3308 1.0067-.3483 1.7506-.8456 2.4491-1.3696.4766-.1173 2.2838-1.1085 2.5607-3.2255.1851-.5253.3931-1 .517-1.6609 1.8981-2.1113.6843-4.7089-.6649-5.517zm-1.0386-.3715c-.0704.8759-4.6354-3.0504-3.8472-3.1808 2.1391-.3558 3.9191.896 3.8472 3.1808zm-2.0155 4.3649c-1.1481.7409-2.8025.2626-3.6953-1.0681-.8928-1.3306-.6858-3.0101.4623-3.7509 1.1481-.7409 2.8025-.2627 3.6953 1.068.8927 1.3307.6858 3.0101-.4623 3.751zM13.6591 1.3721c.0396.1967.0843.321.1354.3577.2537-.272.4611-.5506.7878-.8123.0011.1537-.0776.3205.1169.4425.1752-.2356.4119-.4459.7263-.6244-.1514.2611-.026.3404.0554.4486.24-.2059.4681-.4144.9109-.5759-.121.1474-.2902.2914-.1108.4607.2473-.1544.496-.3086 1.0833-.4183-.1323.1475-.4059.295-.2401.4426.3104-.1186.6539-.2047 1.034-.2546-.182.1496-.3337.2963-.1846.4122.3323-.1022.7899-.2398 1.2372-.1212l-.2832.2849c-.0314.0382.6623.0297 1.1202.0364-.167.2321-.3375.4562-.437.8548.0454.0459.2723.0204.4862 0-.2194.4618-.6004.5783-.6893.776.134.1015.32.075.5232.006-.158.3254-.4892.5484-.7509.8123.0662.047.1818.075.4555.0425-.2418.257-.5339.492-.8802.7032.0614.0708.2722.0681.4678.0727-.3136.3069-.7173.466-1.0955.6668.1885.1288.3234.0988.4678.097-.2676.2198-.7225.3342-1.1448.4668.0803.1249.1607.1589.3324.194-.447.2473-1.0873.1343-1.2679.2607.0435.1243.1665.2053.3139.2728-.7197.0418-2.6879-.0262-3.0652-1.5156.7367-.8094 2.0813-1.7593 4.394-2.934-1.7994.6022-3.4229 1.405-4.7817 2.5096-1.5978-.7436-.4965-2.6197.283-3.3645zm-1.6126 5.3718c1.1329-.0123 2.5356.8325 2.53 1.6286-.005.7027-.9851 1.2715-2.5213 1.2607-1.5043-.0177-2.5172-.7148-2.5137-1.3957.003-.5603 1.2282-1.5263 2.505-1.4936zm-5.7646-.6006c.1717-.0351.252-.0692.3323-.194-.4223-.1327-.8772-.247-1.1448-.4668.1444.0018.2792.0318.4678-.097-.3783-.2008-.782-.3599-1.0956-.6668.1955-.0048.4064-.002.4677-.0728-.3462-.2113-.6383-.4463-.8801-.7033.2738.0325.3893.0045.4555-.0425-.2617-.264-.593-.487-.7509-.8123.2032.069.3892.0954.5232-.006-.089-.1977-.47-.3142-.6894-.776.214.0204.4409.0459.4863 0-.0994-.3985-.2698-.6226-.4369-.8547.4579-.0067 1.1516.0018 1.1202-.0364l-.2831-.2849c.4472-.1186.9049.019 1.2371.1213.1492-.1159-.0026-.2626-.1847-.4123.3801.05.7236.1361 1.034.2547.1659-.1476-.1076-.2951-.24-.4426.5872.1097.8361.2639 1.0833.4183.1794-.1694.0103-.3133-.1108-.4607.4428.1615.6709.37.911.5759.0814-.1082.2068-.1875.0554-.4486.3143.1785.5511.3888.7263.6244.1945-.122.1159-.2888.1169-.4426.3267.2618.534.5404.7879.8124.0511-.0366.0959-.161.1354-.3577.7794.7448 1.8807 2.6208.2831 3.3646-1.3589-1.1039-2.9817-1.9064-4.78-2.5086 2.3115 1.174 3.6556 2.1239 4.392 2.9328-.3773 1.4895-2.3455 1.5575-3.0651 1.5157.1473-.0676.2703-.1485.3139-.2728-.1806-.1264-.8209-.0134-1.2679-.2607zm2.8175 1.1334c.7881.1304-3.7769 4.0567-3.8472 3.1809-.0719-2.2846 1.7079-3.5367 3.8472-3.1809zm-4.847 8.7567c-1.1094-.8789-1.4668-3.4529.5901-4.6097 1.2394-.3273.4184 5.051-.5901 4.6097zm4.2656 4.5989c-.6257.3719-2.1452.2187-3.2252-1.3095-.7283-1.2823-.6345-2.5872-.123-2.9705.7648-.4589 1.9464.1609 2.8559 1.2003.7923.9405 1.1536 2.5927.4923 3.0797zm-1.2415-5.6086c-1.1481-.7409-1.3551-2.4203-.4623-3.7511.8928-1.3307 2.5472-1.8089 3.6952-1.068 1.1481.7409 1.3551 2.4203.4623 3.7509-.8926 1.3308-2.5471 1.809-3.6952 1.0682zm4.7948 8.2279c-1.3763.0584-2.7258-1.1105-2.7081-1.5157-.0206-.594 1.6758-1.0578 2.782-1.0306 1.1131-.0479 2.6068.3531 2.6097.8851.0184.5166-1.3547 1.6838-2.6836 1.6612zm2.7584-5.8578c.0081 1.3899-1.226 2.5225-2.7562 2.5299-1.5302.0073-2.7773-1.1135-2.7854-2.5033v-.0265c-.008-1.3899 1.2259-2.5226 2.7562-2.5299 1.5302-.0073 2.7773 1.1134 2.7853 2.5033a.7794.7794 0 0 1 .0001.0265zm3.855 2.0029c-1.186 1.6208-2.7916 1.684-3.3896 1.2325-.6255-.5811-.148-2.3854.7094-3.3747v-.0003c.9812-1.0912 2.0302-1.8037 2.7609-1.2469.4919.4828.7805 2.3008-.0807 3.3894zm1.0724-3.4301c-1.0086.4413-1.8298-4.9372-.5901-4.61 2.0568 1.1569 1.6994 3.731.5901 4.61zm-.0256-8.3279h.2985v-.5304h.2986c.1502 0 .2053.0624.2262.2052.0152.1088.0113.2395.0477.3253h.2984c-.0533-.0763-.0515-.2358-.0571-.3213-.0097-.1373-.0513-.2796-.1977-.3176v-.0037c.1502-.061.2149-.1807.2149-.341 0-.2048-.1539-.3738-.3974-.3738h-.732v1.3573zm.2985-1.1255h.3269c.1333 0 .2054.0573.2054.188 0 .1369-.0721.1942-.2054.1942H20.03v-.3822zm-1.0337.4633c0 .7009.5682 1.2694 1.2695 1.2694s1.2695-.5684 1.2695-1.2694c0-.7013-.5683-1.2697-1.2695-1.2697-.7013 0-1.2695.5684-1.2695 1.2697zm2.3275 0c0 .5845-.4737 1.058-1.058 1.058s-1.058-.4735-1.058-1.058c0-.5849.4737-1.058 1.058-1.058s1.058.4731 1.058 1.058z"/></svg><span>Raspberry Pi</span></li><li title="ESP32"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.926 19.324a7.6 7.6 0 00-2.983-6.754 7.44 7.44 0 00-3.828-1.554.697.697 0 01-.606-.731.674.674 0 01.743-.617 8.97 8.97 0 018 9.805 7.828 7.828 0 01-.298 1.542l1.989.56a11.039 11.039 0 001.714-.651 12.159 12.159 0 00.217-2.343A12.57 12.57 0 007.212 6.171a5.53 5.53 0 00-2 0 4.354 4.354 0 00-2.16 1.337 4.274 4.274 0 001.909 6.856 9.896 9.896 0 001.074.195 4.011 4.011 0 013.337 3.954 3.965 3.965 0 01-.64 2.16l1.371.88a10.182 10.182 0 002.057.342 7.52 7.52 0 00.754-2.628m.16 4.73A13.073 13.073 0 01.001 10.983 12.982 12.982 0 013.83 1.737l.743.697a12.067 12.067 0 000 17.141 12.067 12.067 0 0017.141 0l.697.697a12.97 12.97 0 01-9.336 3.726M24 10.993A10.993 10.993 0 0012.949 0c-.389 0-.766 0-1.143.057l-.252.732a18.912 18.912 0 0111.588 11.576l.731-.263c0-.366.069-.732.069-1.143m-1.269 5.165A17.53 17.53 0 007.818 1.27a11.119 11.119 0 00-2.457 1.77v1.635A13.919 13.919 0 0119.268 18.57h1.634a11.713 11.713 0 001.771-2.446M7.92 17.884a1.691 1.691 0 11-1.69-1.691 1.691 1.691 0 011.69 1.691"/></svg><span>ESP32</span></li><li title="Arduino"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.087 6.146c-.3 0-.607.017-.907.069-2.532.367-4.23 2.239-5.18 3.674-.95-1.435-2.648-3.307-5.18-3.674a6.49 6.49 0 0 0-.907-.069C2.648 6.146 0 8.77 0 12s2.656 5.854 5.913 5.854c.3 0 .607-.017.916-.069 2.531-.376 4.23-2.247 5.18-3.683.949 1.436 2.647 3.307 5.18 3.683.299.043.607.069.915.069C21.344 17.854 24 15.23 24 12s-2.656-5.854-5.913-5.854zM6.53 15.734a3.837 3.837 0 0 1-.625.043c-2.148 0-3.889-1.7-3.889-3.777 0-2.085 1.749-3.777 3.898-3.777.208 0 .416.017.624.043 2.39.35 3.847 2.768 4.347 3.734-.508.974-1.974 3.384-4.355 3.734zm11.558.043c-.208 0-.416-.017-.624-.043-2.39-.35-3.856-2.768-4.347-3.734.491-.966 1.957-3.384 4.347-3.734.208-.026.416-.043.624-.043 2.149 0 3.89 1.7 3.89 3.777 0 2.085-1.75 3.777-3.89 3.777zm1.65-4.404v1.134h-1.205v1.182h-1.156v-1.182H16.17v-1.134h1.206V10.19h1.156v1.183h1.206zM4.246 12.498H7.82v-1.125H4.245v1.125z"/></svg><span>Arduino</span></li><li title="Python"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg><span>Python</span></li><li title="Cisco"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.331 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.186 1.186 0 01-.806-.237 1.038 1.038 0 01-.352-.498 1.21 1.21 0 01-.023-.667c.052-.225.178-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.34 2.34 0 00-.903.206c-.287.132-.54.327-.739.571a2.221 2.221 0 00-.04 2.705c.295.378.709.645 1.175.756.491.12 1.006.102 1.487-.052l.082-.023M5.336 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.183 1.183 0 01-.806-.237 1.03 1.03 0 01-.351-.498 1.202 1.202 0 01-.024-.667c.052-.225.177-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.344 2.344 0 00-.903.206 2.08 2.08 0 00-.74.571 2.224 2.224 0 00-.041 2.705 2.11 2.11 0 001.176.756c.491.12 1.005.102 1.487-.052l.083-.023M9.26 17.249l-.004.957.07.012c.22.041.441.069.664.085.195.019.391.022.587.012.187-.014.372-.049.551-.104.21-.06.405-.163.571-.305a1.16 1.16 0 00.333-.478 1.31 1.31 0 00-.007-.96 1.068 1.068 0 00-.298-.414 1.261 1.261 0 00-.438-.255l-.722-.268a.388.388 0 01-.197-.188.245.245 0 01.008-.219.382.382 0 01.154-.142.798.798 0 01.257-.074c.153-.022.308-.021.46.005.18.02.358.051.533.096l.038.008v-.883l-.069-.015a4.749 4.749 0 00-.543-.097 2.844 2.844 0 00-.714-.003c-.3.027-.585.143-.821.33-.16.126-.281.293-.351.484-.104.29-.105.608 0 .899.054.145.14.274.252.381.097.093.207.173.327.236.157.084.324.149.497.195.057.017.114.035.17.054l.085.031.024.01c.084.03.162.078.226.14.045.042.08.094.101.151a.325.325 0 01.001.161.339.339 0 01-.166.198.856.856 0 01-.275.086 2.032 2.032 0 01-.427.021 5.208 5.208 0 01-.557-.074 9.195 9.195 0 01-.287-.067l-.033-.006zm-2.475.995h1.05v-4.167h-1.05v4.167zm12.162-2.936a1.095 1.095 0 011.541.158 1.094 1.094 0 01-.157 1.541l-.017.014a1.096 1.096 0 01-1.367-1.713m-1.525.854a2.193 2.193 0 002.666 2.107 2.139 2.139 0 00.701-3.937 2.207 2.207 0 00-3.367 1.83M22.961 10.728a.52.52 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M20.117 10.728a.522.522 0 001.041 0V8.139a.521.521 0 00-1.04 0v2.589M17.231 11.771a.521.521 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M14.393 10.728a.521.521 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M11.494 10.728a.522.522 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M8.624 10.728a.52.52 0 001.039 0V8.139a.52.52 0 00-1.039 0v2.589M5.737 11.771a.52.52 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M2.876 10.728a.522.522 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M0 10.728a.521.521 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155"/></svg><span>Cisco</span></li><li title="Kotlin"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 24H0V0h24L12 12Z"/></svg><span>Kotlin</span></li><li title="Flutter"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></svg><span>Flutter</span></li><li title="PHP"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></svg><span>PHP</span></li><li title="Git"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg><span>Git</span></li></ul><div class="skills">
           <div class="skill reveal">
             <h3>Embedded &amp; IoT</h3>
             <ul class="tags"><li>Raspberry Pi 4</li><li>ESP32</li><li>Arduino Uno</li><li>Sensor kapasitif, RFID, IR, induktif, ultrasonik</li><li>Motor servo</li><li>WiFi</li><li>Telegram Bot</li></ul>
@@ -419,6 +395,7 @@
             <ul class="tags"><li>Visual Studio Code</li><li>Arduino IDE</li><li>Git &amp; GitHub</li><li>Microsoft Office</li><li>Canva</li></ul>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
@@ -426,7 +403,7 @@
     <section class="section" id="akademik">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="index mono">05</p>
+          <p class="index mono" hidden>05</p>
           <h2>Pendidikan, publikasi &amp; sertifikat</h2>
         </header>
 
@@ -450,13 +427,13 @@
               <p class="pub__venue">Komputika: Jurnal Sistem Komputer · Vol. 15 No. 1, April 2026</p>
               <h4>Prediksi Penyakit Liver dengan Model Perbandingan Logistic Regression, Support Vector Machine, dan Random Forest</h4>
               <p class="muted">Hidayat, Wicaksono M.F., Wicaksono Y.J., Wibawa S.M., Septia E.N.P.</p>
-              <a href="https://doi.org/10.34010/komputika.v15i1.19799" target="_blank" rel="noopener" class="mono">DOI 10.34010/komputika.v15i1.19799 ↗</a>
+              <a href="https://doi.org/10.34010/komputika.v15i1.19799" target="_blank" rel="noopener" class="mono">DOI 10.34010/komputika.v15i1.19799</a>
             </article>
             <article class="pub">
               <p class="pub__venue">NED University Journal of Research · Vol. XXII, INCITEST'25 · 2025</p>
               <h4>SIPILAH: An IoT-Connected Automatic Waste Sorting System Using Infrared, Inductive, Capacitive, and Ultrasonic Sensors with Arduino Uno and ESP32</h4>
               <p class="muted">Wicaksono Y.J. (penulis pertama), Wibawa S.M., Setiana D.R., Arfaraaz F., Hidayat, Jurakobilovich T.S.</p>
-              <a href="https://doi.org/10.35453/NEDJR-INCITEST015-2025" target="_blank" rel="noopener" class="mono">DOI 10.35453/NEDJR-INCITEST015-2025 ↗</a>
+              <a href="https://doi.org/10.35453/NEDJR-INCITEST015-2025" target="_blank" rel="noopener" class="mono">DOI 10.35453/NEDJR-INCITEST015-2025</a>
             </article>
           </div>
         </div>
@@ -510,7 +487,7 @@
     <!-- KONTAK -->
     <section class="section contact" id="kontak">
       <div class="wrap contact__inner reveal">
-        <p class="index mono">06</p>
+        <p class="index mono" hidden>06</p>
         <h2>Mari berdiskusi</h2>
         <p class="lead">Saya terbuka untuk posisi Junior IoT / Embedded Engineer, Network Engineer, atau Software Developer, dan bersedia ditempatkan di Bandung dan sekitarnya serta Jabodetabek. Hubungi saya lewat email, WhatsApp, atau LinkedIn.</p>
         <div class="contact__links">
@@ -520,20 +497,20 @@
           </a>
           <a class="contact__item" href="https://wa.me/6288221454348" target="_blank" rel="noopener">
             <span class="mono">Telepon / WhatsApp</span>
-            <strong>+62 882-2145-4348 ↗</strong>
+            <strong>+62 882-2145-4348</strong>
           </a>
           <a class="contact__item" href="https://github.com/YuuArr" target="_blank" rel="noopener">
             <span class="mono">GitHub</span>
-            <strong>github.com/YuuArr ↗</strong>
+            <strong>github.com/YuuArr</strong>
           </a>
           <a class="contact__item" href="https://www.linkedin.com/in/yudis-jalu-2ba461457/" target="_blank" rel="noopener">
             <span class="mono">LinkedIn</span>
-            <strong>linkedin.com/in/yudis-jalu ↗</strong>
+            <strong>linkedin.com/in/yudis-jalu</strong>
           </a>
         </div>
         <div class="contact__actions">
           <button class="btn btn--light" type="button" data-copy="yudisjalu03@gmail.com">Salin alamat email</button>
-          <a class="btn btn--light" href="assets/cv/CV_Yudis_Jalu_Wicaksono.pdf" download>Unduh CV (PDF) ↓</a>
+          <a class="btn btn--light" href="assets/cv/CV_Yudis_Jalu_Wicaksono.pdf" download>Unduh CV (PDF)</a>
         </div>
       </div>
     </section>
@@ -543,7 +520,7 @@
     <div class="wrap footer__inner">
       <span>© 2026 Yudis Jalu Wicaksono</span>
       <span class="footer__links"><a href="https://github.com/YuuArr" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/yudis-jalu-2ba461457/" target="_blank" rel="noopener">LinkedIn</a></span>
-      <a href="#atas">Kembali ke atas ↑</a>
+      <a href="#atas">Kembali ke atas</a>
     </div>
   </footer>
 
@@ -554,5 +531,6 @@
   </dialog>
   <div class="toast" role="status" aria-live="polite"></div>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/gelap.js" defer></script>
 </body>
 </html>
