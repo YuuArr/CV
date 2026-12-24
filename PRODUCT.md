@@ -22,7 +22,7 @@ Opened from links in CVs, emails, LinkedIn, and Glints, on both desktop and phon
 
 ## Capabilities and Constraints
 - Static HTML/CSS/JS hosted on GitHub Pages (repo YuuArr/CV, branch main).
-- All existing text content is kept unchanged; only the visual presentation may be replaced.
+- The core content must stay the same (facts, project details, experience, publications, certificates, contact). Layout, structure, and presentation may change freely.
 - The project filter, per-project details, CV download, and contact links must keep working.
 - Language: Indonesian.
 
