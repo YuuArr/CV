@@ -54,7 +54,7 @@
           </div>
           <div class="hero__stats">
             <div><b>3,68</b><span>IPK / 4,00</span></div>
-            <div><b>7</b><span>Proyek</span></div>
+            <div><b>9</b><span>Proyek</span></div>
             <div><b>2</b><span>Publikasi ilmiah</span></div>
           </div>
         </div>
@@ -172,9 +172,9 @@
             <p class="section__sub">Klik “Detail” pada kartu untuk melihat cara kerja dan hasil pengujiannya.</p>
           </div>
           <div class="filters" role="group" aria-label="Saring proyek">
-            <button class="filter is-active" data-filter="semua" aria-pressed="true">Semua <span>7</span></button>
-            <button class="filter" data-filter="iot" aria-pressed="false">IoT &amp; Embedded <span>2</span></button>
-            <button class="filter" data-filter="aplikasi" aria-pressed="false">Aplikasi &amp; AI <span>4</span></button>
+            <button class="filter is-active" data-filter="semua" aria-pressed="true">Semua <span>9</span></button>
+            <button class="filter" data-filter="iot" aria-pressed="false">IoT &amp; Embedded <span>3</span></button>
+            <button class="filter" data-filter="aplikasi" aria-pressed="false">Aplikasi &amp; AI <span>5</span></button>
             <button class="filter" data-filter="riset" aria-pressed="false">Riset ML <span>1</span></button>
           </div>
         </header>
@@ -224,6 +224,53 @@
                 </ul>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/SiPilah" target="_blank" rel="noopener">GitHub ↗</a><a href="https://doi.org/10.35453/NEDJR-INCITEST015-2025" target="_blank" rel="noopener">Jurnal ↗</a></div>
+            </div>
+          </article>
+
+          <!-- PinoutLab -->
+          <article class="card reveal" data-cat="iot">
+            <figure class="card__media card__media--art" aria-hidden="true">
+              <div class="art art--ml">
+                <div class="ml"><span>ESP32</span><span>Uno</span><span>ATmega</span><span class="is-best">Pi 4</span></div>
+                <div class="search__hint mono">122 proyek · simulator di browser</div>
+              </div>
+            </figure>
+            <div class="card__body">
+              <p class="card__meta mono"><span>Web · Proyek mandiri</span><span>2026</span></p>
+              <h3>PinoutLab</h3>
+              <p>Situs belajar mikrokontroler berbahasa Indonesia: pilih proyek, lihat rangkaiannya, lalu jalankan kodenya langsung di simulator browser.</p>
+              <ul class="tags"><li>Astro</li><li>React</li><li>TypeScript</li><li>WebAssembly</li><li>Pyodide</li></ul>
+              <details>
+                <summary>Detail</summary>
+                <ul>
+                  <li>122 proyek belajar untuk ESP32, Arduino Uno, ATmega328P, dan Raspberry Pi 4, lengkap dengan daftar komponen dan tabel sambungan.</li>
+                  <li>Gambar board dan rangkaian dibuat dari data pin, jadi gambar dan tabel sambungan selalu sesuai; build gagal bila ada pin yang salah.</li>
+                  <li>Simulator ESP32 (WebAssembly), AVR (avr8js), dan Raspberry Pi (Python lewat Pyodide), plus penerjemah C/C++ untuk kode yang diubah pengguna.</li>
+                  <li>Diuji dengan Vitest dan Playwright.</li>
+                </ul>
+              </details>
+              <div class="card__links"><a href="https://github.com/YuuArr/PinoutLab" target="_blank" rel="noopener">GitHub ↗</a></div>
+            </div>
+          </article>
+
+          <!-- Angl -->
+          <article class="card reveal" data-cat="aplikasi">
+            <figure class="card__media card__media--phones"><img src="assets/img/angl-1.webp" width="295" height="640" loading="lazy" alt="Tutorial komposisi langsung di kamera aplikasi Angl"><img src="assets/img/angl-2.webp" width="295" height="640" loading="lazy" alt="Daftar materi belajar foto di aplikasi Angl"></figure>
+            <div class="card__body">
+              <p class="card__meta mono"><span>Android &amp; web</span><span>2026</span></p>
+              <h3>Angl</h3>
+              <p>Kamera dengan pelatih foto di dalamnya: memandu sudut, komposisi, dan pose saat memotret, lalu menilai hasilnya dengan AI.</p>
+              <ul class="tags"><li>Flutter</li><li>Google ML Kit</li><li>FastAPI</li><li>Gemini</li><li>GitHub Actions</li></ul>
+              <details>
+                <summary>Detail</summary>
+                <ul>
+                  <li>Garis bantu komposisi dan penanda horizon dari sensor HP, hijau saat HP lurus.</li>
+                  <li>Deteksi 13 titik tubuh di HP tanpa internet untuk mencocokkan pose (skor 0–100%), dengan jepret otomatis saat pose cocok.</li>
+                  <li>API FastAPI meminta Gemini menilai foto dalam skema JSON ketat, lalu memvalidasinya dengan Pydantic.</li>
+                  <li>114 tes Flutter dan 42 tes backend di CI; dirilis sebagai APK Android dan versi web.</li>
+                </ul>
+              </details>
+              <div class="card__links"><a href="https://github.com/YuuArr/angl" target="_blank" rel="noopener">GitHub ↗</a><a href="https://yuuarr.github.io/angl/" target="_blank" rel="noopener">Coba versi web ↗</a></div>
             </div>
           </article>
 
