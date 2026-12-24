@@ -168,3 +168,11 @@ summary::after{font-family:var(--font-body)}
 @media (max-width:620px){.hero__facts{grid-template-columns:1fr 1fr}.hero__facts div{padding:12px 14px}.hero__facts dd{font-size:.88rem}.avail{font-size:.8rem}}
 .skip{background:var(--blue-2)!important;color:#fff!important}
 .btn--primary,.filter.is-active,.rail .nav__menu a.is-current{background-color:var(--blue-2)}
+
+/* Kelebihan dan studi kasus proyek */
+.card__win{color:var(--cyan);font-weight:600;font-size:.92rem;line-height:1.5;margin:-2px 0 14px;padding-left:12px;border-left:2px solid var(--blue)}
+.case{margin-top:14px}
+.case h4{font-size:.86rem;font-weight:700;color:var(--text);margin-bottom:6px}
+.case p{color:var(--text-2);font-size:.93rem;margin:0}
+.case ul{margin-top:0}
+.projects{align-items:start}

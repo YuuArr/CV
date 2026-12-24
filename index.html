@@ -163,15 +163,11 @@
               <p class="card__meta mono"><span>Tugas akhir</span><span>2026</span></p>
               <h3>Globe Sentuh Berbasis Raspberry Pi 4</h3>
               <p>Media pembelajaran benua untuk siswa SD: sentuh benua untuk mendengar penjelasannya, lalu kerjakan kuis yang tingkat kesulitannya menyesuaikan jawaban.</p>
+              <p class="card__win">Dinilai "Sangat Baik" oleh guru (92,14%) dan siswa (90,54%) saat diuji langsung di sekolah dasar.</p>
               <ul class="tags"><li>Python</li><li>Raspberry Pi 4</li><li>RFID</li><li>PHP &amp; MySQL</li><li>Text-to-Speech</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>6 sensor sentuh kapasitif TTP223B, pembaca RFID MFRC522, LED indikator, input suara lewat mikrofon, dan keluaran Text-to-Speech.</li>
-                  <li>Web admin PHP dan MySQL untuk data siswa, guru, kelas, bank soal, dan materi, tersinkron dengan perangkat melalui API.</li>
-                  <li>Dynamic Difficulty Adjustment 3 level dengan 10 soal per sesi dan 3 kesempatan menjawab.</li>
-                  <li>Uji kelayakan di SDN Kencana Indah 02: 92,14% (7 guru) dan 90,54% (28 siswa), kategori “Sangat Baik”.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Materi benua di SD biasanya diajarkan lewat buku dan gambar diam, sehingga siswa cepat bosan dan guru sulit mengetahui pemahaman tiap siswa.</p></div><div class="case"><h4>Solusi</h4><ul><li>Globe dengan 6 sensor sentuh. Siswa menyentuh benua, lalu globe menjelaskannya dengan suara (Text-to-Speech).</li><li>Kuis dengan kartu RFID per siswa. Tingkat kesulitannya naik atau turun mengikuti jawaban (3 level, 10 soal per sesi, 3 kesempatan menjawab).</li><li>Web admin PHP–MySQL untuk guru: data siswa, kelas, bank soal, dan materi, tersinkron ke perangkat lewat API.</li></ul></div><div class="case"><h4>Hasil</h4><ul><li>Uji kelayakan di SDN Kencana Indah 02: 92,14% dari 7 guru dan 90,54% dari 28 siswa, kategori "Sangat Baik".</li><li>Menjadi tugas akhir S1.</li></ul></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/Globe-Sentuh" target="_blank" rel="noopener">GitHub</a></div>
             </div>
@@ -184,15 +180,11 @@
               <p class="card__meta mono"><span>Proyek capstone</span><span>2025</span></p>
               <h3>SIPILAH, Pemilah Sampah Otomatis</h3>
               <p>Memilah sampah ke tong logam, organik, dan anorganik secara otomatis, lalu mengirim notifikasi Telegram saat tong hampir penuh.</p>
+              <p class="card__win">Dipasang dan dipakai warga Cipadung Kidul, lalu terbit di jurnal internasional sebagai penulis pertama.</p>
               <ul class="tags"><li>C/C++</li><li>Arduino Uno</li><li>ESP32</li><li>Sensor</li><li>Telegram Bot</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>Arduino Uno mengendalikan 4 motor servo serta sensor infrared, induktif, dan kapasitif.</li>
-                  <li>ESP32 dengan 3 sensor ultrasonik memantau volume tiap tong lewat WiFi.</li>
-                  <li>Diuji dengan 20 percobaan klasifikasi dan dipasang di Kelurahan Cipadung Kidul, Bandung.</li>
-                  <li>Dipublikasikan di NED University Journal of Research (INCITEST'25), sebagai penulis pertama.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Sampah rumah tangga sering tercampur antara logam, organik, dan anorganik, dan tong yang penuh baru ketahuan setelah meluap.</p></div><div class="case"><h4>Solusi</h4><ul><li>Tutup terbuka otomatis saat ada orang mendekat (sensor ultrasonik dan servo).</li><li>Pemilahan 2 tahap: sensor induktif mendeteksi logam, lalu sensor kapasitif memisahkan organik dan anorganik. Semuanya dikendalikan Arduino Uno dengan 4 servo.</li><li>ESP32 dengan 3 sensor ultrasonik memantau isi tiap tong dan mengirim notifikasi Telegram saat tong hampir penuh.</li></ul></div><div class="case"><h4>Hasil</h4><ul><li>Diuji dengan 20 percobaan klasifikasi dan dipasang untuk warga Kelurahan Cipadung Kidul, Bandung.</li><li>Terbit di NED University Journal of Research (INCITEST'25).</li><li>Firmware-nya dirapikan ulang supaya bisa diuji otomatis di CI tanpa perangkat keras.</li></ul></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/SiPilah" target="_blank" rel="noopener">GitHub</a><a href="https://doi.org/10.35453/NEDJR-INCITEST015-2025" target="_blank" rel="noopener">Jurnal</a></div>
             </div>
@@ -205,15 +197,11 @@
               <p class="card__meta mono"><span>Web · Proyek mandiri</span><span>2026</span></p>
               <h3>PinoutLab</h3>
               <p>Situs belajar mikrokontroler berbahasa Indonesia: pilih proyek, lihat rangkaiannya, lalu jalankan kodenya langsung di simulator browser.</p>
+              <p class="card__win">122 proyek mikrokontroler yang bisa langsung dijalankan di browser, tanpa membeli alat.</p>
               <ul class="tags"><li>Astro</li><li>React</li><li>TypeScript</li><li>WebAssembly</li><li>Pyodide</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>122 proyek belajar untuk ESP32, Arduino Uno, ATmega328P, dan Raspberry Pi 4, lengkap dengan daftar komponen dan tabel sambungan.</li>
-                  <li>Gambar board dan rangkaian dibuat dari data pin, jadi gambar dan tabel sambungan selalu sesuai; build gagal bila ada pin yang salah.</li>
-                  <li>Simulator ESP32 (WebAssembly), AVR (avr8js), dan Raspberry Pi (Python lewat Pyodide), plus penerjemah C/C++ untuk kode yang diubah pengguna.</li>
-                  <li>Diuji dengan Vitest dan Playwright.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Pemula sering salah memasang kabel karena gambar rangkaian di tutorial tidak sama dengan tabel pin, dan tidak semua orang punya board untuk mencoba.</p></div><div class="case"><h4>Solusi</h4><ul><li>Gambar board dan rangkaian dibuat otomatis dari data pin, jadi gambar dan tabel sambungan selalu sama. Build langsung gagal kalau ada pin yang salah.</li><li>Simulator di browser untuk ESP32 (WebAssembly), Arduino/AVR (avr8js), dan Raspberry Pi (Python lewat Pyodide), plus penerjemah C/C++ untuk kode yang diubah pengguna.</li><li>Seluruh penjelasan berbahasa Indonesia.</li></ul></div><div class="case"><h4>Hasil</h4><ul><li>122 proyek untuk ESP32, Arduino Uno, ATmega328P, dan Raspberry Pi 4, lengkap dengan daftar komponen dan tabel sambungan.</li><li>Diuji otomatis dengan Vitest dan Playwright di layar desktop dan HP.</li></ul></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/PinoutLab" target="_blank" rel="noopener">GitHub</a></div>
             </div>
@@ -226,15 +214,11 @@
               <p class="card__meta mono"><span>Android &amp; web</span><span>2026</span></p>
               <h3>Angl</h3>
               <p>Kamera dengan pelatih foto di dalamnya: memandu sudut, komposisi, dan pose saat memotret, lalu menilai hasilnya dengan AI.</p>
+              <p class="card__win">Memandu pose dan komposisi langsung di kamera tanpa internet, lalu menilai fotonya dengan AI.</p>
               <ul class="tags"><li>Flutter</li><li>Google ML Kit</li><li>FastAPI</li><li>Gemini</li><li>GitHub Actions</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>Garis bantu komposisi dan penanda horizon dari sensor HP, hijau saat HP lurus.</li>
-                  <li>Deteksi 13 titik tubuh di HP tanpa internet untuk mencocokkan pose (skor 0–100%), dengan jepret otomatis saat pose cocok.</li>
-                  <li>API FastAPI meminta Gemini menilai foto dalam skema JSON ketat, lalu memvalidasinya dengan Pydantic.</li>
-                  <li>114 tes Flutter dan 42 tes backend di CI; dirilis sebagai APK Android dan versi web.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Banyak orang kesulitan mengambil foto yang enak dilihat, padahal aturannya bisa dipelajari. Aplikasi kamera biasa tidak memberi tahu apa yang salah.</p></div><div class="case"><h4>Solusi</h4><ul><li>Garis bantu komposisi dan penanda horizon dari sensor HP, berubah hijau saat HP sudah lurus.</li><li>Deteksi 13 titik tubuh langsung di HP untuk mencocokkan pose (skor 0–100%), dengan jepret otomatis saat pose cocok.</li><li>Penilaian foto oleh Gemini lewat API FastAPI, dengan format jawaban JSON yang divalidasi Pydantic.</li></ul></div><div class="case"><h4>Hasil</h4><ul><li>Dirilis sebagai APK Android dan versi web.</li><li>114 tes Flutter dan 42 tes backend berjalan otomatis di CI.</li></ul></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/angl" target="_blank" rel="noopener">GitHub</a><a href="https://yuuarr.github.io/angl/" target="_blank" rel="noopener">Coba versi web</a></div>
             </div>
@@ -247,14 +231,11 @@
               <p class="card__meta mono"><span>Android · Proyek mandiri</span><span>2026</span></p>
               <h3>Rutinku</h3>
               <p>Pengingat rutinitas harian yang bisa diberi perintah dalam kalimat biasa, misalnya “tunda olahraga 30 menit”.</p>
+              <p class="card__win">Jadwal bisa diatur dengan kalimat biasa, bahkan tanpa internet.</p>
               <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>ML di perangkat</li><li>Gemini</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>Asisten 3 lapis: pengurai perintah bahasa Indonesia yang berjalan offline, model regresi logistik yang dilatih di perangkat untuk memprediksi kegiatan yang berisiko terlewat, dan Gemini sebagai cadangan daring.</li>
-                  <li>Saran jadwal dari prakiraan cuaca (Open-Meteo), selalu dengan pratinjau dan tombol Urungkan.</li>
-                  <li>Panggilan Gemini lewat Cloudflare Worker dengan validasi dan pembatas laju; 164 tes otomatis lulus.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Aplikasi pengingat biasa harus diatur lewat banyak menu, dan tidak memberi tahu kegiatan mana yang rawan terlewat.</p></div><div class="case"><h4>Solusi</h4><ul><li>Pengurai perintah bahasa Indonesia yang berjalan offline, misalnya "tunda olahraga 30 menit".</li><li>Model regresi logistik yang dilatih langsung di HP untuk memprediksi kegiatan yang berisiko terlewat.</li><li>Gemini sebagai cadangan daring lewat Cloudflare Worker, dengan validasi dan pembatas laju.</li><li>Saran jadwal dari prakiraan cuaca, selalu dengan pratinjau dan tombol Urungkan.</li></ul></div><div class="case"><h4>Hasil</h4><p>164 tes otomatis lulus.</p></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/Rutinku" target="_blank" rel="noopener">GitHub</a></div>
             </div>
@@ -267,14 +248,11 @@
               <p class="card__meta mono"><span>Android · Proyek mandiri</span><span>2026</span></p>
               <h3>Flowcast</h3>
               <p>Pencatat keuangan pribadi berbantuan AI: tulis pengeluaran seperti chat atau foto struk, lalu periksa drafnya sebelum disimpan.</p>
+              <p class="card__win">Catat pengeluaran cukup dengan mengetik seperti chat atau memotret struk, dan datanya tetap di HP.</p>
               <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Gemini &amp; Claude API</li><li>GitHub Actions</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>Mencatat transaksi dari kalimat bebas, foto struk, dan screenshot DANA; nominal seperti “15rb” atau “goceng” dikenali.</li>
-                  <li>Data hanya tersimpan di HP, dengan kunci biometrik dan API key di Android Keystore.</li>
-                  <li>Anggaran, simulasi cicilan, ekspor CSV, dan APK v1.1.1 yang dirilis lewat CI.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Mencatat keuangan secara manual merepotkan, sehingga transaksi sering lupa dicatat.</p></div><div class="case"><h4>Solusi</h4><ul><li>Mencatat transaksi dari kalimat bebas, foto struk, dan screenshot DANA. Nominal seperti "15rb" atau "goceng" dikenali.</li><li>Hasil AI ditampilkan sebagai draf untuk diperiksa sebelum disimpan.</li><li>Data hanya tersimpan di HP, dengan kunci biometrik dan API key di Android Keystore.</li></ul></div><div class="case"><h4>Hasil</h4><p>APK v1.1.1 dirilis lewat CI, lengkap dengan fitur anggaran, simulasi cicilan, dan ekspor CSV.</p></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/Flowcast" target="_blank" rel="noopener">GitHub</a></div>
             </div>
@@ -287,14 +265,11 @@
               <p class="card__meta mono"><span>Desktop · Proyek mandiri</span><span>2026</span></p>
               <h3>ARRthistic</h3>
               <p>Editor video ringan berbahasa Indonesia untuk Windows, dibuat untuk video cerita pendek di laptop kelas menengah.</p>
+              <p class="card__win">Editor video berbahasa Indonesia yang tetap ringan di laptop RAM 8 GB.</p>
               <ul class="tags"><li>Tauri 2 (Rust)</li><li>Svelte 5</li><li>TypeScript</li><li>WebGL2</li><li>FFmpeg</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>227 efek berbasis shader GLSL, pencarian efek yang tahan salah ketik, dan impor shot list Excel langsung ke timeline.</li>
-                  <li>Memilih Tauri agar tetap ringan di laptop RAM 8 GB.</li>
-                  <li>Diuji dengan tes unit (Vitest) dan tes render untuk setiap efek (Playwright).</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Editor video populer terlalu berat untuk laptop kelas menengah, padahal yang dibutuhkan hanya video cerita pendek.</p></div><div class="case"><h4>Solusi</h4><ul><li>Dibangun dengan Tauri (Rust) supaya ringan.</li><li>227 efek berbasis shader GLSL, dengan pencarian efek yang tahan salah ketik.</li><li>Impor shot list Excel langsung ke timeline.</li></ul></div><div class="case"><h4>Hasil</h4><p>Diuji dengan tes unit (Vitest) dan tes render untuk setiap efek (Playwright).</p></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/ARRthistic" target="_blank" rel="noopener">GitHub</a></div>
             </div>
@@ -307,13 +282,11 @@
               <p class="card__meta mono"><span>Plugin · Proyek mandiri</span><span>2026</span></p>
               <h3>Ketik Efek</h3>
               <p>Panel Adobe Premiere Pro 2019: ketik nama efek, tekan Enter, dan efek langsung dipasang ke klip yang dipilih.</p>
+              <p class="card__win">Satu efek editing terpasang hanya dengan mengetik namanya dan menekan Enter.</p>
               <ul class="tags"><li>JavaScript</li><li>ExtendScript</li><li>Adobe CEP</li><li>ESLint</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>Memasang efek editing yang berulang (grade warna, zoom, transisi, teks) tanpa banyak klik.</li>
-                  <li>133 tes berjalan di CI memakai model tiruan Premiere di Node.js.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Mengedit video esai berarti memasang belasan efek yang sama ratusan kali. Di Premiere, setiap efek butuh beberapa klik dan keyframe manual.</p></div><div class="case"><h4>Solusi</h4><ul><li>Panel dengan satu kotak pencarian. Ketik "ken burns" atau "flash", tekan Enter, dan efek langsung dibangun di klip yang dipilih.</li><li>Pencarian tahan salah ketik, slider untuk mengatur ulang efek, dan setiap perubahan bisa dibatalkan.</li><li>Tanpa AI dan tanpa internet.</li></ul></div><div class="case"><h4>Hasil</h4><p>133 tes berjalan di CI memakai model tiruan Premiere di Node.js.</p></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/Efek-Premiere-Pro" target="_blank" rel="noopener">GitHub</a></div>
             </div>
@@ -326,14 +299,11 @@
               <p class="card__meta mono"><span>Riset machine learning</span><span>2026</span></p>
               <h3>Prediksi Penyakit Liver</h3>
               <p>Perbandingan Logistic Regression, SVM, dan Random Forest pada 579 data pasien, dipublikasikan di Komputika: Jurnal Sistem Komputer.</p>
+              <p class="card__win">Penelitian yang terbit di jurnal, lalu diulang dalam Python dengan evaluasi yang bisa diperiksa ulang.</p>
               <ul class="tags"><li>Orange Data Mining</li><li>Python</li><li>Random Forest</li><li>SVM</li></ul>
               <details>
                 <summary>Detail</summary>
-                <ul>
-                  <li>3 skenario pembagian data (60:40, 70:30, 80:20), masing-masing dengan 10 kali pengacakan ulang.</li>
-                  <li>Random Forest terbaik: F1-score 0,696 dan MCC 0,203 (80:20); fitur paling berpengaruh adalah enzim hati dan bilirubin.</li>
-                  <li>Repo GitHub-nya mengulang studi ini dalam Python, dengan data uji yang terpisah dari data latih.</li>
-                </ul>
+                <div class="case"><h4>Masalah</h4><p>Perlu diketahui model mana yang paling andal untuk memprediksi penyakit liver dari hasil tes darah rutin.</p></div><div class="case"><h4>Solusi</h4><ul><li>Membandingkan Logistic Regression, SVM, dan Random Forest pada 579 data pasien.</li><li>3 skenario pembagian data (60:40, 70:30, 80:20), masing-masing dengan 10 kali pengacakan ulang.</li><li>Studi diulang dalam Python dengan data uji yang terpisah dari data latih, seed tetap, dan CI.</li></ul></div><div class="case"><h4>Hasil</h4><ul><li>Random Forest terbaik: F1-score 0,696 dan MCC 0,203 (80:20). Fitur paling berpengaruh adalah enzim hati dan bilirubin.</li><li>Terbit di Komputika: Jurnal Sistem Komputer, Vol. 15 No. 1, April 2026.</li></ul></div>
               </details>
               <div class="card__links"><a href="https://github.com/YuuArr/Deteksi-Penyakit-Liver" target="_blank" rel="noopener">GitHub</a><a href="https://doi.org/10.34010/komputika.v15i1.19799" target="_blank" rel="noopener">Jurnal</a></div>
             </div>
