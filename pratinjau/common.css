@@ -1,0 +1,9 @@
+/* Shared reset for the three preview directions: removes the old decorative layer. */
+.hero::before, .spec__led, .dot { display: none !important; }
+.index { display: none; }
+.mono { font-family: var(--font-body); letter-spacing: 0; }
+.card:hover, .cert__thumb:hover { transform: none; box-shadow: none; }
+.js .reveal { opacity: 1; transform: none; transition: none; }
+.search .mono::after { animation: none; }
+.card__media--phones img { box-shadow: none; }
+.eyebrow { background: none; border: 0; padding: 0; border-radius: 0; }
